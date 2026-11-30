@@ -1,0 +1,14 @@
+NAVE — OPENING ON MAC
+
+The experience must be opened through a local web address. Double-clicking index.html makes browsers block the local CSV and module files.
+
+1. Unzip the download.
+2. Open Terminal (Applications → Utilities → Terminal).
+3. Type `cd ` (include a space), drag the unzipped project folder from Finder into Terminal, then press Return.
+4. Start a server that listens only on this Mac:
+
+   python3 -m http.server 8000 --bind 127.0.0.1
+
+5. Open http://127.0.0.1:8000 in Safari or Chrome. Leave Terminal open while using the experience.
+
+Your CSV stays on this computer. To stop the server, return to Terminal and press Control-C. Meta Quest WebXR needs an HTTPS-hosted version; this local preview is for desktop.
